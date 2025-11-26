@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "city_report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3f55b955-4790-4e33-9b7e-461608d77009"
+  }
+}
